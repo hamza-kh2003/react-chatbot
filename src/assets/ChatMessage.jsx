@@ -15,7 +15,7 @@ const ChatMessage = ({ chat }) => {
             <MdSmartToy size="20" className="fill-[#fff]" />
           </span>
           <p className="px-[16px] py-[12px] max-w-[75%] bg-[#F6F2FF] rounded-t-xl rounded-r-xl break-words whitespace-pre-line text-sm ">
-            {chat.text}
+            {chat.loading ? "..." : chat.text}
           </p>
         </div>
       )}

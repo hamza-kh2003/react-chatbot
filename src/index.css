@@ -3,3 +3,9 @@
 body {
   font-family: "Inter", sans-serif;
 }
+
+@media (max-height: 502px) {
+  .my-custom-height {
+    height: 100vh; /* h-screen */
+  }
+}

@@ -13,14 +13,7 @@ const ChatForm = ({ setChatHistory, chatHistory, generateBotResponse }) => {
       { role: "user", text: userMessage },
     ]);
 
-    setTimeout(() => {
-      setChatHistory((history) => [...history, { role: "model", text: "..." }]);
-
-      generateBotResponse([
-        ...chatHistory,
-        { role: "user", text: userMessage },
-      ]);
-    }, 600);
+    generateBotResponse([...chatHistory, { role: "user", text: userMessage }]);
     setUserMessage("");
   };
 
